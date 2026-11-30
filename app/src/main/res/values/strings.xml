@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GiroControl</string>
+
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_giroscopio">Giroscopio</string>
+    <string name="nav_historial">Historial</string>
+
+    <string name="header_title">GIROCONTROL</string>
+    <string name="sensor_active">SENSOR ACTIVO</string>
+    <string name="sensor_missing">SIN GIROSCOPIO</string>
+    <string name="section_axis_mapping">MAPEO DE EJES</string>
+    <string name="section_sensitivity">UMBRAL DE DISPARO</string>
+
+    <string name="axis_x_tag">EJE X · WORD</string>
+    <string name="axis_y_tag">EJE Y · WEB</string>
+    <string name="axis_z_tag">EJE Z · MEDIA</string>
+
+    <string name="app_word">Microsoft Word</string>
+    <string name="app_browser">Navegador Web</string>
+    <string name="app_media">Reproductor Media</string>
+
+    <string name="pkg_word">com.microsoft.office.word</string>
+    <string name="target_browser">https://www.google.com</string>
+    <string name="target_media">AUDIO / MÚSICA</string>
+
+    <string name="badge_ready">LISTA</string>
+    <string name="badge_available">DISPONIBLE</string>
+    <string name="badge_not_installed">NO INSTALADA</string>
+    <string name="badge_executed">EJECUTADA</string>
+
+    <string name="preset_soft">SUAVE\n2.0 rad/s</string>
+    <string name="preset_normal">NORMAL\n2.8 rad/s</string>
+    <string name="preset_strong">FUERTE\n3.8 rad/s</string>
+
+    <string name="cta_open_hud">ABRIR HUD RADAR</string>
+
+    <string name="state_armed">ARMADO</string>
+    <string name="state_locked">BLOQUEADO · ESTABILIZA</string>
+    <string name="state_paused">EN PAUSA</string>
+    <string name="state_no_sensor">SIN SENSOR</string>
+
+    <string name="btn_activate">ACTIVAR</string>
+    <string name="btn_pause">PAUSAR</string>
+    <string name="telemetry_header">TELEMETRÍA EN VIVO</string>
+    <string name="default_rad_value">+0.00 rad/s</string>
+    <string name="dismiss_banner">CERRAR</string>
+
+    <string name="history_header">BITÁCORA DE MISIONES</string>
+    <string name="history_empty">SIN REGISTROS</string>
+    <string name="history_clear_desc">Limpiar bitácora</string>
+    <string name="dialog_clear_title">LIMPIAR BITÁCORA</string>
+    <string name="dialog_clear_message">ELIMINAR TODOS LOS REGISTROS DE SQLITE.</string>
+    <string name="dialog_confirm">BORRAR</string>
+    <string name="dialog_cancel">CANCELAR</string>
+</resources>
